@@ -1,0 +1,547 @@
+{
+  "accounts": [
+    {
+      "handle": "OpenAI",
+      "category": "ai",
+      "group": "official",
+      "weight": 13,
+      "note": "OpenAI 官方，新模型、API、ChatGPT 产品首发"
+    },
+    {
+      "handle": "AnthropicAI",
+      "category": "ai",
+      "group": "official",
+      "weight": 13,
+      "note": "Claude 官方"
+    },
+    {
+      "handle": "GoogleDeepMind",
+      "category": "ai",
+      "group": "official",
+      "weight": 12,
+      "note": "Gemini / DeepMind 模型和研究"
+    },
+    {
+      "handle": "GoogleAI",
+      "category": "ai",
+      "group": "official",
+      "weight": 10,
+      "note": "Google AI 产品和研究"
+    },
+    {
+      "handle": "AIatMeta",
+      "category": "ai",
+      "group": "official",
+      "weight": 11,
+      "note": "Meta AI / Llama 官方"
+    },
+    {
+      "handle": "MistralAI",
+      "category": "ai",
+      "group": "official",
+      "weight": 11,
+      "note": "Mistral 模型发布和开放权重动态"
+    },
+    {
+      "handle": "xai",
+      "category": "ai",
+      "group": "official",
+      "weight": 10,
+      "note": "Grok / xAI 官方"
+    },
+    {
+      "handle": "huggingface",
+      "category": "ai",
+      "group": "platform",
+      "weight": 10,
+      "note": "开源模型、数据集、Spaces、社区热点"
+    },
+    {
+      "handle": "OpenRouterAI",
+      "category": "ai",
+      "group": "platform",
+      "weight": 11,
+      "note": "新模型 ID、第三方模型上架、路由平台动态"
+    },
+    {
+      "handle": "lmarena_ai",
+      "category": "ai",
+      "group": "benchmark",
+      "weight": 12,
+      "note": "LMArena 匿名模型和榜单信号"
+    },
+    {
+      "handle": "lmsysorg",
+      "category": "ai",
+      "group": "benchmark",
+      "weight": 10,
+      "note": "Chatbot Arena / LMSYS 相关"
+    },
+    {
+      "handle": "ArtificialAnlys",
+      "category": "ai",
+      "group": "benchmark",
+      "weight": 12,
+      "note": "模型速度、价格、能力评测"
+    },
+    {
+      "handle": "btibor91",
+      "category": "ai",
+      "group": "leaks",
+      "weight": 10,
+      "note": "ChatGPT / Claude / Gemini 前端代码和隐藏功能挖掘"
+    },
+    {
+      "handle": "testingcatalog",
+      "category": "ai",
+      "group": "leaks",
+      "weight": 10,
+      "note": "AI 产品 beta、A/B 测试、新功能信号"
+    },
+    {
+      "handle": "simonw",
+      "category": "ai",
+      "group": "analysis",
+      "weight": 8,
+      "note": "LLM 新模型实测和技术核验"
+    },
+    {
+      "handle": "karpathy",
+      "category": "ai",
+      "group": "analysis",
+      "weight": 7,
+      "note": "AI 技术观点和趋势判断"
+    },
+    {
+      "handle": "emollick",
+      "category": "ai",
+      "group": "analysis",
+      "weight": 7,
+      "note": "AI 应用、教育和工作流"
+    },
+    {
+      "handle": "rowancheung",
+      "category": "ai",
+      "group": "news",
+      "weight": 7,
+      "note": "AI 新闻聚合"
+    },
+    {
+      "handle": "TheRundownAI",
+      "category": "ai",
+      "group": "news",
+      "weight": 7,
+      "note": "每日 AI 热点"
+    },
+    {
+      "handle": "dotey",
+      "category": "ai",
+      "group": "cn",
+      "weight": 8,
+      "note": "中文 AI 圈模型、产品、工具动态"
+    },
+    {
+      "handle": "op7418",
+      "category": "ai",
+      "group": "cn",
+      "weight": 8,
+      "note": "中文 AI 产品、工具实测和热点"
+    },
+    {
+      "handle": "Alibaba_Qwen",
+      "category": "ai",
+      "group": "official",
+      "weight": 12,
+      "note": "Qwen 官方，新模型、开源权重和产品更新"
+    },
+    {
+      "handle": "deepseek_ai",
+      "category": "ai",
+      "group": "official",
+      "weight": 12,
+      "note": "DeepSeek 官方，新模型、推理模型和开源动态"
+    },
+    {
+      "handle": "cohere",
+      "category": "ai",
+      "group": "official",
+      "weight": 10,
+      "note": "Cohere 官方，企业模型和产品更新"
+    },
+    {
+      "handle": "AI21Labs",
+      "category": "ai",
+      "group": "official",
+      "weight": 8,
+      "note": "AI21 Labs 官方，模型和产品更新"
+    },
+    {
+      "handle": "NousResearch",
+      "category": "ai",
+      "group": "open_model",
+      "weight": 11,
+      "note": "开源模型社区核心源，新模型和训练方向信号"
+    },
+    {
+      "handle": "Teknium1",
+      "category": "ai",
+      "group": "open_model",
+      "weight": 10,
+      "note": "开源 LLM 圈重要个人源，模型社区早期动向"
+    },
+    {
+      "handle": "_akhaliq",
+      "category": "ai",
+      "group": "model_watch",
+      "weight": 10,
+      "note": "Hugging Face、论文、新模型发布高频发现源"
+    },
+    {
+      "handle": "reach_vb",
+      "category": "ai",
+      "group": "model_watch",
+      "weight": 9,
+      "note": "Hugging Face / 开源模型生态发布信号"
+    },
+    {
+      "handle": "swyx",
+      "category": "ai",
+      "group": "analysis",
+      "weight": 9,
+      "note": "AI Engineer 圈模型、agent、开发者热点聚合"
+    },
+    {
+      "handle": "nearcyan",
+      "category": "ai",
+      "group": "leaks",
+      "weight": 9,
+      "note": "AI 模型和产品早期信号，需标注待验证"
+    },
+    {
+      "handle": "aidan_mclau",
+      "category": "ai",
+      "group": "leaks",
+      "weight": 9,
+      "note": "新模型表现、AI 产品变化和圈内讨论"
+    },
+    {
+      "handle": "SmokeAwayyy",
+      "category": "ai",
+      "group": "leaks",
+      "weight": 9,
+      "note": "AI 圈早期消息、模型讨论和热点爆料，需标注待验证"
+    },
+    {
+      "handle": "rohanpaul_ai",
+      "category": "ai",
+      "group": "analysis",
+      "weight": 8,
+      "note": "AI 技术热点、模型进展、论文和产品聚合"
+    },
+    {
+      "handle": "bindureddy",
+      "category": "ai",
+      "group": "analysis",
+      "weight": 8,
+      "note": "AI 产品和模型趋势观点"
+    },
+    {
+      "handle": "replicate",
+      "category": "ai",
+      "group": "platform",
+      "weight": 9,
+      "note": "新模型部署和可调用模型上架"
+    },
+    {
+      "handle": "ollama",
+      "category": "ai",
+      "group": "platform",
+      "weight": 9,
+      "note": "本地模型生态和新模型支持"
+    },
+    {
+      "handle": "togethercompute",
+      "category": "ai",
+      "group": "platform",
+      "weight": 9,
+      "note": "开源模型推理平台和模型服务上架信号"
+    },
+    {
+      "handle": "GroqInc",
+      "category": "ai",
+      "group": "platform",
+      "weight": 8,
+      "note": "高速推理平台，新模型支持和 demo"
+    },
+    {
+      "handle": "CerebrasSystems",
+      "category": "ai",
+      "group": "platform",
+      "weight": 8,
+      "note": "推理和模型服务平台信号"
+    },
+    {
+      "handle": "perplexity_ai",
+      "category": "ai",
+      "group": "product",
+      "weight": 8,
+      "note": "AI 搜索产品更新，模型切换和 agent 迹象"
+    },
+    {
+      "handle": "vllm_project",
+      "category": "ai",
+      "group": "infra",
+      "weight": 8,
+      "note": "新模型推理支持和工程落地信号"
+    },
+    {
+      "handle": "Gradio",
+      "category": "ai",
+      "group": "platform",
+      "weight": 7,
+      "note": "Demo、Spaces 和模型应用传播信号"
+    },
+    {
+      "handle": "SteamDB",
+      "category": "games",
+      "group": "database",
+      "weight": 12,
+      "note": "Steam 数据库、上架、包、价格、热度"
+    },
+    {
+      "handle": "Wario64",
+      "category": "games",
+      "group": "deals_news",
+      "weight": 10,
+      "note": "商店页面、预购、折扣、上架信号"
+    },
+    {
+      "handle": "gematsu",
+      "category": "games",
+      "group": "news",
+      "weight": 10,
+      "note": "日系、主机、多平台新作"
+    },
+    {
+      "handle": "VGC_News",
+      "category": "games",
+      "group": "news",
+      "weight": 10,
+      "note": "主机、大厂、行业新闻"
+    },
+    {
+      "handle": "IGN",
+      "category": "games",
+      "group": "news",
+      "weight": 7,
+      "note": "综合游戏新闻"
+    },
+    {
+      "handle": "pcgamer",
+      "category": "games",
+      "group": "news",
+      "weight": 8,
+      "note": "PC / Steam / 独立游戏"
+    },
+    {
+      "handle": "billbil_kun",
+      "category": "games",
+      "group": "leaks",
+      "weight": 11,
+      "note": "PS Plus、Game Pass、版本、定价、发售前信息"
+    },
+    {
+      "handle": "NateTheHate2",
+      "category": "games",
+      "group": "leaks",
+      "weight": 9,
+      "note": "Nintendo Direct、复刻、移植和主机传闻"
+    },
+    {
+      "handle": "JeffGrubb",
+      "category": "games",
+      "group": "leaks",
+      "weight": 9,
+      "note": "发布会节奏、Xbox/PS/Nintendo 行业传闻"
+    },
+    {
+      "handle": "Kurakasis",
+      "category": "games",
+      "group": "leaks",
+      "weight": 9,
+      "note": "商标、项目名、公告前线索"
+    },
+    {
+      "handle": "PlaystationSize",
+      "category": "games",
+      "group": "database",
+      "weight": 10,
+      "note": "PSN 数据库、容量、预载、上架"
+    },
+    {
+      "handle": "tomwarren",
+      "category": "games",
+      "group": "analysis",
+      "weight": 8,
+      "note": "Microsoft / Xbox 游戏业务"
+    },
+    {
+      "handle": "JezCorden",
+      "category": "games",
+      "group": "analysis",
+      "weight": 8,
+      "note": "Xbox、微软第一方、Game Pass"
+    },
+    {
+      "handle": "jasonschreier",
+      "category": "games",
+      "group": "reporting",
+      "weight": 11,
+      "note": "大厂内部项目、延期、取消和行业级报道"
+    },
+    {
+      "handle": "Roblox",
+      "category": "roblox",
+      "group": "official",
+      "weight": 12,
+      "note": "Roblox 官方平台动态"
+    },
+    {
+      "handle": "Roblox_RTC",
+      "category": "roblox",
+      "group": "community_news",
+      "weight": 8,
+      "note": "Roblox 社区新闻和平台热点"
+    },
+    {
+      "handle": "Bloxy_News",
+      "category": "roblox",
+      "group": "community_news",
+      "weight": 8,
+      "note": "Roblox 更新、活动、平台变动"
+    },
+    {
+      "handle": "HYPEX",
+      "category": "games",
+      "group": "datamine",
+      "weight": 8,
+      "note": "Fortnite 数据挖掘、联动、活动"
+    },
+    {
+      "handle": "ShiinaBR",
+      "category": "games",
+      "group": "datamine",
+      "weight": 8,
+      "note": "Fortnite 版本更新和联动爆料"
+    }
+  ],
+  "searches": [
+    {
+      "name": "ai_unreleased_models",
+      "category": "ai",
+      "query": "(\"new model\" OR \"stealth model\" OR \"unreleased model\" OR \"model card\" OR \"benchmark\") (OpenAI OR ChatGPT OR Claude OR Gemini OR Mistral OR Llama OR Grok OR LMArena OR OpenRouter)",
+      "lang": "en",
+      "product": "Top",
+      "weight": 8
+    },
+    {
+      "name": "ai_cn_hotspots",
+      "category": "ai",
+      "query": "(新模型 OR 模型发布 OR 隐藏模型 OR 匿名模型 OR 大模型) (OpenAI OR Claude OR Gemini OR Grok OR Llama OR Mistral)",
+      "lang": "zh",
+      "product": "Top",
+      "weight": 7
+    },
+    {
+      "name": "steam_new_games",
+      "category": "games",
+      "query": "(Steam OR SteamDB) (\"new game\" OR \"announced\" OR \"release date\" OR \"playtest\" OR \"demo\" OR \"early access\" OR leak)",
+      "lang": "en",
+      "product": "Top",
+      "weight": 8
+    },
+    {
+      "name": "major_game_leaks",
+      "category": "games",
+      "query": "(\"Nintendo Direct\" OR \"Game Pass\" OR \"PS Plus\" OR PlayStation OR Xbox OR Switch) (leak OR rumor OR announced OR \"release date\")",
+      "lang": "en",
+      "product": "Top",
+      "weight": 8
+    },
+    {
+      "name": "roblox_new_games",
+      "category": "roblox",
+      "query": "(Roblox) (\"new game\" OR \"new experience\" OR \"update\" OR \"event\" OR \"UGC\" OR \"creator\")",
+      "lang": "en",
+      "product": "Top",
+      "weight": 8
+    }
+  ],
+  "keywords": {
+    "ai": [
+      "new model",
+      "model release",
+      "released",
+      "launch",
+      "stealth model",
+      "unreleased",
+      "benchmark",
+      "eval",
+      "leaderboard",
+      "arena",
+      "lmarena",
+      "openrouter",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "mistral",
+      "llama",
+      "grok",
+      "reasoning",
+      "agent",
+      "multimodal",
+      "open weights",
+      "api",
+      "新模型",
+      "模型发布",
+      "匿名模型",
+      "大模型"
+    ],
+    "games": [
+      "steam",
+      "steamdb",
+      "new game",
+      "announced",
+      "release date",
+      "demo",
+      "playtest",
+      "early access",
+      "trailer",
+      "wishlist",
+      "leak",
+      "rumor",
+      "nintendo direct",
+      "playstation",
+      "xbox",
+      "game pass",
+      "ps plus",
+      "rating",
+      "新游戏",
+      "发售日",
+      "爆料"
+    ],
+    "roblox": [
+      "roblox",
+      "experience",
+      "ugc",
+      "creator",
+      "studio",
+      "event",
+      "update",
+      "new game",
+      "new experience",
+      "罗布乐思",
+      "新游戏"
+    ]
+  }
+}

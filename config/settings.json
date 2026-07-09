@@ -1,0 +1,17 @@
+{
+  "lookback_hours": 72,
+  "max_tweets_per_account": 50,
+  "max_search_results_per_query": 50,
+  "max_items_for_ai": 80,
+  "min_score": 5.5,
+  "collector_workers": 6,
+  "request_timeout_seconds": 12,
+  "request_retries": 1,
+  "timezone": "Asia/Shanghai",
+  "report_title": "AI 与游戏情报日报",
+  "output_dir": "runs",
+  "database_path": "data/intel.sqlite",
+  "openai_model": "gpt-4.1-mini",
+  "openai_max_output_tokens": 2200,
+  "telegram_disable_web_page_preview": true
+}

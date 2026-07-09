@@ -1,0 +1,8 @@
+# 每天北京时间 09:00 运行日报。
+# 先把 /ABS/PATH/TO/find_word 替换为你的实际项目路径。
+#
+# 编辑 crontab:
+#   crontab -e
+#
+# 写入:
+#   0 9 * * * cd /ABS/PATH/TO/find_word/twitter_intel && mkdir -p logs && /ABS/PATH/TO/find_word/.venv/bin/python scripts/run_daily_digest.py >> logs/cron.log 2>&1
